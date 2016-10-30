@@ -1,4 +1,4 @@
-W1BUR has been around for decades, but has spent too much of that time in storage/stasis. 
+[W1BUR](https://w1bur.github.io) has been around for decades, but has spent too much of that time in storage/stasis. 
 Here we brainstorm to make the club have a sustainable, active presence by summer 2017.
 
 University ham radio clubs in general have natural ebb and flow cycles. 
